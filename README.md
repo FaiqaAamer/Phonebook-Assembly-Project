@@ -8,16 +8,12 @@ Unlike modern applications built with high‑level languages and graphical inter
 
 ---
 
-## 📌 Project Highlights
-• Written entirely in x86 Assembly Language  
-• Console‑based, menu‑driven interface  
-• Modular procedures for clarity and reusability  
-• Emphasis on memory management and array handling  
-• Utilized DOS interrupts for input/output operations  
+## Project Highlights
+The project was written entirely in x86 Assembly Language and designed as a console‑based, menu‑driven application. It emphasizes modular procedures for clarity and reusability, with a strong focus on memory management and array handling. DOS interrupts were used extensively to manage input and output operations, making the system efficient and closer to hardware interaction.
 
 ---
 
-## ⚙️ Core Functionalities
+## Core Functionalities
 • Add Contact  
 • Update Contact  
 • Search Contact  
@@ -27,7 +23,7 @@ Unlike modern applications built with high‑level languages and graphical inter
 
 ---
 
-## 💡 My Contribution
+## My Contribution
 I primarily worked on the **Add Contact function**, which involved:  
 • Capturing user input for name and number  
 • Storing data efficiently in arrays  
@@ -37,7 +33,7 @@ This strengthened my skills in **string handling, array management, and interrup
 
 ---
 
-## 📖 Key Learnings
+## Key Learnings
 • Low‑level program execution and debugging  
 • Efficient data storage using arrays  
 • Procedure‑based modular programming  
@@ -45,13 +41,20 @@ This strengthened my skills in **string handling, array management, and interrup
 
 ---
 
-## 🛠️ How to Run
+## How to Run
+
+There are **two ways to run this project**:
+
+### 1. Using DOSBox / MASM
 1. Install **DOSBox** or any 8086 emulator.  
 2. Assemble the source code using **MASM/TASM**.  
 3. Run the program in the DOS environment.  
 
-Example:
-```bash
-tasm phonebook.asm
-tlink phonebook.obj
-phonebook.exe
+### 2. Using VS code
+1. Open this file in VS code.
+2. Run after installing MASM/TASM extension
+
+---
+
+## Acknowledgment
+Special thanks to Ms. Mufrah for her guidance and support throughout this project.
