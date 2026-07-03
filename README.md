@@ -58,3 +58,14 @@ There are **two ways to run this project**:
 
 ## Acknowledgment
 Special thanks to Ms. Mufrah for her guidance and support throughout this project.
+
+--- 
+
+## Author
+**Faiqa Aamer** 
+
+---
+
+## Connect with me
+- 🌐 GitHub: https://github.com/FaiqaAamer  
+- 💼 LinkedIn: https://www.linkedin.com/in/faiqa-aamer-a84a083ab/
