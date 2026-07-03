@@ -1,6 +1,6 @@
-# 📖 Assembly Language Phonebook Management System
+# Assembly Language Phonebook Management System
 
-## 🚀 Introduction
+## Introduction
 This project was developed during my 3rd semester of Computer Science as a semester project under the guidance of **Ms. Mufrah**.  
 It is a **Phonebook Management System** implemented in **x86 Assembly Language**, focusing on low‑level programming concepts such as registers, memory organization, arrays, and DOS interrupts.
 
