@@ -67,5 +67,6 @@ Special thanks to Ms. Mufrah for her guidance and support throughout this projec
 ---
 
 ## Connect with me
-- 🌐 GitHub: https://github.com/FaiqaAamer  
-- 💼 LinkedIn: https://www.linkedin.com/in/faiqa-aamer-a84a083ab/
+- GitHub: https://github.com/FaiqaAamer  
+- LinkedIn: https://www.linkedin.com/in/faiqa-aamer-a84a083ab/
+- Gmail: techwithfaiqa04@gmail.com
